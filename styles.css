@@ -29,3 +29,6 @@
 
 /* Keep the requested two-column catalogue on small phones as well */
 @media(max-width:420px){.product-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 10px}.product-photo{height:clamp(150px,42vw,190px)}.product-info h3{font-size:15px}.product-info p{font-size:8px}.product-purchase{gap:7px}.order-button{white-space:normal;line-height:1.35}}
+
+.header-actions{display:flex;align-items:center;gap:18px}.language-switch{display:flex;align-items:center;border:1px solid #cb708755;border-radius:30px;padding:3px;gap:2px}.language-switch button{border:0;background:transparent;color:var(--berry);border-radius:20px;padding:6px 9px;font:600 9px 'DM Sans',sans-serif;cursor:pointer}.language-switch button.active{background:var(--berry);color:#fff}
+@media(max-width:760px){.header-actions{display:flex;gap:10px}.header-actions .header-cta{display:none}}
