@@ -1,0 +1,85 @@
+[
+  {
+    "name": "Rosé Daydream",
+    "detail": "Pink roses · Baby’s breath",
+    "price": 285000,
+    "category": "Roses",
+    "tag": "BESTSELLER",
+    "image": "photo-1520763185298-1b434c919102",
+    "alt": "Pink rose bouquet"
+  },
+  {
+    "name": "Sunny Side",
+    "detail": "Sunflowers · Seasonal blooms",
+    "price": 220000,
+    "category": "Sunflowers",
+    "image": "photo-1508610048659-a06b669e3321",
+    "alt": "Sunflower bouquet"
+  },
+  {
+    "name": "Pastel Poetry",
+    "detail": "Mixed pastels · Eucalyptus",
+    "price": 310000,
+    "category": "Bouquets",
+    "tag": "NEW",
+    "image": "photo-1525310072745-f49212b5ac6d",
+    "alt": "Pastel flower arrangement"
+  },
+  {
+    "name": "Blush Romance",
+    "detail": "Garden roses · Pink spray roses",
+    "price": 350000,
+    "category": "Roses",
+    "image": "photo-1490750967868-88aa4486c946",
+    "alt": "Romantic pink roses"
+  },
+  {
+    "name": "Golden Hour",
+    "detail": "Sunflowers · Daisies",
+    "price": 245000,
+    "category": "Sunflowers",
+    "image": "photo-1470252649378-9c29740c9fa8",
+    "alt": "Warm yellow floral arrangement"
+  },
+  {
+    "name": "Lily Whisper",
+    "detail": "White lilies · Eucalyptus",
+    "price": 295000,
+    "category": "Lilies",
+    "image": "photo-1494972308805-463bc619d34e",
+    "alt": "White lily bouquet"
+  },
+  {
+    "name": "Cotton Blossom",
+    "detail": "Carnations · Soft pink roses",
+    "price": 275000,
+    "category": "Bouquets",
+    "image": "photo-1508610048659-a06b669e3321",
+    "alt": "Soft pink flower bouquet"
+  },
+  {
+    "name": "Velvet Rose",
+    "detail": "Red roses · Classic wrap",
+    "price": 385000,
+    "category": "Roses",
+    "image": "photo-1518895949257-7621c3c786d7",
+    "alt": "Classic red roses"
+  },
+  {
+    "name": "Pure Serenity",
+    "detail": "White lilies · Baby’s breath",
+    "price": 325000,
+    "category": "Lilies",
+    "image": "photo-1523438885200-e635ba2c371e",
+    "alt": "Elegant white lilies"
+  },
+  {
+    "name": "Sunday Bloom",
+    "detail": "Seasonal mix · Pastel wrap",
+    "price": 260000,
+    "category": "Bouquets",
+    "tag": "POPULAR",
+    "image": "photo-1494627681218-3a7f8c4a5f5c",
+    "alt": "Mixed seasonal flower bouquet"
+  }
+]
