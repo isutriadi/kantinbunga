@@ -12,59 +12,118 @@
   "categories": [
     {
       "id": "all",
-      "label": "All flowers"
+      "label": {
+        "id": "Semua bunga",
+        "en": "All flowers"
+      }
     },
     {
       "id": "Bouquets",
-      "label": "Bouquets"
+      "label": {
+        "id": "Buket",
+        "en": "Bouquets"
+      }
     },
     {
       "id": "Roses",
-      "label": "Roses"
+      "label": {
+        "id": "Mawar",
+        "en": "Roses"
+      }
     },
     {
       "id": "Sunflowers",
-      "label": "Sunflowers"
+      "label": {
+        "id": "Bunga matahari",
+        "en": "Sunflowers"
+      }
     },
     {
       "id": "Lilies",
-      "label": "Lilies"
+      "label": {
+        "id": "Lili",
+        "en": "Lilies"
+      }
     }
   ],
   "labels": {
-    "home": "Home",
-    "collection": "Collection",
-    "about": "About Us",
-    "contact": "Contact",
-    "discover": "Discover Flowers",
-    "heroEyebrow": "FLOWERS FOR EVERY FEELING",
-    "heroTitle": "Let every story<br><em>blossom.</em>",
-    "heroDescription": "From warm greetings to life’s most special moments, let flowers say the beautiful things words sometimes cannot.",
-    "explore": "Explore the collection",
-    "ourStory": "Our story",
-    "crafted": "Thoughtfully arranged",
-    "forDays": "For brighter, more meaningful days",
-    "aboutEyebrow": "HELLO, FLOWER LOVERS",
-    "aboutTitle": "Simple gestures,<br><em>beautiful feelings.</em>",
-    "aboutDescription": "We believe every flower has a language. At Kantin Bunga, we carefully select each bloom and turn it into a little gift that leaves a lasting impression.",
-    "collectionEyebrow": "A SELECTION FROM THE HEART",
-    "collectionTitle": "Find your <em>kind of bloom.</em>",
-    "viewCollection": "Explore all flowers",
-    "previous": "Previous page",
-    "next": "Next page",
-    "showing": "Showing",
-    "of": "of",
-    "products": "products",
-    "order": "Order on WhatsApp",
-    "quote": "“Flowers don’t rush,<br>yet they always <em>bloom in their own time.</em>”",
-    "quoteBy": "— A LITTLE NOTE FROM KANTIN BUNGA —",
-    "contactEyebrow": "LET’S MAKE SOMEONE SMILE",
-    "contactTitle": "Have a story<br><em>you’d love to send?</em>",
-    "contactDescription": "Tell us about your special moment. We’ll help you find the perfect arrangement to express it.",
-    "contactButton": "Order via WhatsApp",
-    "backToTop": "Back to top",
-    "footer": "Made with love & petals."
+    "id": {
+      "home": "Beranda",
+      "collection": "Koleksi",
+      "about": "Tentang Kami",
+      "contact": "Kontak",
+      "discover": "Lihat Bunga",
+      "heroEyebrow": "BUNGA UNTUK SETIAP PERASAAN",
+      "heroTitle": "Biarkan setiap cerita<br><em>bermekaran.</em>",
+      "heroDescription": "Dari sapaan hangat hingga momen paling istimewa, biarkan bunga menyampaikan hal indah yang terkadang sulit diungkapkan dengan kata-kata.",
+      "explore": "Jelajahi koleksi",
+      "ourStory": "Cerita kami",
+      "crafted": "Dirangkai dengan sepenuh hati",
+      "forDays": "Untuk hari yang lebih cerah dan bermakna",
+      "aboutEyebrow": "HALO, PECINTA BUNGA",
+      "aboutTitle": "Gestur sederhana,<br><em>kesan istimewa.</em>",
+      "aboutDescription": "Kami percaya setiap bunga memiliki bahasanya sendiri. Di Kantin Bunga, kami memilih setiap kuntum dengan cermat dan merangkainya menjadi hadiah kecil yang meninggalkan kesan mendalam.",
+      "collectionEyebrow": "PILIHAN DARI HATI",
+      "collectionTitle": "Temukan <em>bunga favoritmu.</em>",
+      "viewCollection": "Jelajahi semua bunga",
+      "previous": "Halaman sebelumnya",
+      "next": "Halaman berikutnya",
+      "showing": "Menampilkan",
+      "of": "dari",
+      "products": "produk",
+      "order": "Pesan via WhatsApp",
+      "quote": "“Bunga tidak pernah terburu-buru,<br>namun selalu <em>mekar pada waktunya.</em>”",
+      "quoteBy": "— CATATAN KECIL DARI KANTIN BUNGA —",
+      "contactEyebrow": "YUK, BUAT SESEORANG TERSENYUM",
+      "contactTitle": "Punya cerita yang<br><em>ingin kamu kirimkan?</em>",
+      "contactDescription": "Ceritakan momen istimewamu. Kami akan membantu menemukan rangkaian bunga yang tepat untuk mengungkapkannya.",
+      "contactButton": "Pesan via WhatsApp",
+      "backToTop": "Kembali ke atas",
+      "footer": "Dibuat dengan cinta & kelopak bunga."
+    },
+    "en": {
+      "home": "Home",
+      "collection": "Collection",
+      "about": "About Us",
+      "contact": "Contact",
+      "discover": "Discover Flowers",
+      "heroEyebrow": "FLOWERS FOR EVERY FEELING",
+      "heroTitle": "Let every story<br><em>blossom.</em>",
+      "heroDescription": "From warm greetings to life’s most special moments, let flowers say the beautiful things words sometimes cannot.",
+      "explore": "Explore the collection",
+      "ourStory": "Our story",
+      "crafted": "Thoughtfully arranged",
+      "forDays": "For brighter, more meaningful days",
+      "aboutEyebrow": "HELLO, FLOWER LOVERS",
+      "aboutTitle": "Simple gestures,<br><em>beautiful feelings.</em>",
+      "aboutDescription": "We believe every flower has a language. At Kantin Bunga, we carefully select each bloom and turn it into a little gift that leaves a lasting impression.",
+      "collectionEyebrow": "A SELECTION FROM THE HEART",
+      "collectionTitle": "Find your <em>kind of bloom.</em>",
+      "viewCollection": "Explore all flowers",
+      "previous": "Previous page",
+      "next": "Next page",
+      "showing": "Showing",
+      "of": "of",
+      "products": "products",
+      "order": "Order on WhatsApp",
+      "quote": "“Flowers don’t rush,<br>yet they always <em>bloom in their own time.</em>”",
+      "quoteBy": "— A LITTLE NOTE FROM KANTIN BUNGA —",
+      "contactEyebrow": "LET’S MAKE SOMEONE SMILE",
+      "contactTitle": "Have a story<br><em>you’d love to send?</em>",
+      "contactDescription": "Tell us about your special moment. We’ll help you find the perfect arrangement to express it.",
+      "contactButton": "Order via WhatsApp",
+      "backToTop": "Back to top",
+      "footer": "Made with love & petals."
+    }
   },
-  "orderMessageTemplate": "Hi, I would like to order {item}.",
-  "showProductCategory": true
+  "orderMessageTemplate": {
+    "id": "Hai, saya mau pesan item {item}.",
+    "en": "Hi, I would like to order {item}."
+  },
+  "showProductCategory": true,
+  "defaultLanguage": "id",
+  "languages": [
+    "id",
+    "en"
+  ]
 }
