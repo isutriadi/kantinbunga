@@ -61,7 +61,7 @@ function renderProducts() {
       </a>
       <div class="product-info">
         <div><h3>${product.name}</h3><p>${product.detail}</p><span class="product-category">${product.category}</span></div>
-        <strong>${rupiah(product.price)}</strong>
+        <div class="product-purchase"><strong>${rupiah(product.price)}</strong><a class="order-button" href="https://wa.me/?text=${encodeURIComponent(`Hai, saya mau pesan item ${product.name}`)}" target="_blank" rel="noopener noreferrer" aria-label="Pesan ${product.name} melalui WhatsApp">Pesan via WhatsApp <span>↗</span></a></div>
       </div>
     </article>
   `).join('');
