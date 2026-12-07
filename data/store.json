@@ -4,7 +4,13 @@
   "whatsappNumber": "",
   "currency": "IDR",
   "locale": "en-US",
-  "announcement": "Fresh flowers, thoughtfully arranged ✿ A complimentary greeting card with every order",
-  "contactMessage": "Hello Kantin Bunga, I would like to place an order.",
+  "announcement": {
+    "id": "Bunga segar, dirangkai dengan sepenuh hati ✿ Kartu ucapan gratis untuk setiap pesanan",
+    "en": "Fresh flowers, thoughtfully arranged ✿ A complimentary greeting card with every order"
+  },
+  "contactMessage": {
+    "id": "Hai Kantin Bunga, saya ingin melakukan pemesanan.",
+    "en": "Hello Kantin Bunga, I would like to place an order."
+  },
   "socialLinks": {}
 }
