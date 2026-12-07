@@ -1,18 +1,30 @@
 [
   {
-    "name": "Rosé Daydream",
+    "name": {
+      "id": "Rosé Daydream",
+      "en": "Rosé Daydream"
+    },
     "detail": {
       "id": "Mawar merah muda · Baby’s breath",
       "en": "Pink roses · Baby’s breath"
     },
     "price": 285000,
     "category": "Roses",
-    "tag": "BESTSELLER",
+    "tag": {
+      "id": "TERLARIS",
+      "en": "BESTSELLER"
+    },
     "image": "photo-1520763185298-1b434c919102",
-    "alt": "Pink rose bouquet"
+    "alt": {
+      "id": "Pink rose bouquet",
+      "en": "Pink rose bouquet"
+    }
   },
   {
-    "name": "Sunny Side",
+    "name": {
+      "id": "Sunny Side",
+      "en": "Sunny Side"
+    },
     "detail": {
       "id": "Bunga matahari · Bunga musiman",
       "en": "Sunflowers · Seasonal blooms"
@@ -20,22 +32,37 @@
     "price": 220000,
     "category": "Sunflowers",
     "image": "photo-1508610048659-a06b669e3321",
-    "alt": "Sunflower bouquet"
+    "alt": {
+      "id": "Sunflower bouquet",
+      "en": "Sunflower bouquet"
+    }
   },
   {
-    "name": "Pastel Poetry",
+    "name": {
+      "id": "Pastel Poetry",
+      "en": "Pastel Poetry"
+    },
     "detail": {
       "id": "Warna pastel campuran · Eukaliptus",
       "en": "Mixed pastels · Eucalyptus"
     },
     "price": 310000,
     "category": "Bouquets",
-    "tag": "NEW",
+    "tag": {
+      "id": "BARU",
+      "en": "NEW"
+    },
     "image": "photo-1525310072745-f49212b5ac6d",
-    "alt": "Pastel flower arrangement"
+    "alt": {
+      "id": "Pastel flower arrangement",
+      "en": "Pastel flower arrangement"
+    }
   },
   {
-    "name": "Blush Romance",
+    "name": {
+      "id": "Blush Romance",
+      "en": "Blush Romance"
+    },
     "detail": {
       "id": "Mawar garden · Mawar semprot pink",
       "en": "Garden roses · Pink spray roses"
@@ -43,10 +70,16 @@
     "price": 350000,
     "category": "Roses",
     "image": "photo-1490750967868-88aa4486c946",
-    "alt": "Romantic pink roses"
+    "alt": {
+      "id": "Romantic pink roses",
+      "en": "Romantic pink roses"
+    }
   },
   {
-    "name": "Golden Hour",
+    "name": {
+      "id": "Golden Hour",
+      "en": "Golden Hour"
+    },
     "detail": {
       "id": "Bunga matahari · Aster",
       "en": "Sunflowers · Daisies"
@@ -54,10 +87,16 @@
     "price": 245000,
     "category": "Sunflowers",
     "image": "photo-1470252649378-9c29740c9fa8",
-    "alt": "Warm yellow floral arrangement"
+    "alt": {
+      "id": "Warm yellow floral arrangement",
+      "en": "Warm yellow floral arrangement"
+    }
   },
   {
-    "name": "Lily Whisper",
+    "name": {
+      "id": "Lily Whisper",
+      "en": "Lily Whisper"
+    },
     "detail": {
       "id": "Lili putih · Eukaliptus",
       "en": "White lilies · Eucalyptus"
@@ -65,10 +104,16 @@
     "price": 295000,
     "category": "Lilies",
     "image": "photo-1494972308805-463bc619d34e",
-    "alt": "White lily bouquet"
+    "alt": {
+      "id": "White lily bouquet",
+      "en": "White lily bouquet"
+    }
   },
   {
-    "name": "Cotton Blossom",
+    "name": {
+      "id": "Cotton Blossom",
+      "en": "Cotton Blossom"
+    },
     "detail": {
       "id": "Anyelir · Mawar pink lembut",
       "en": "Carnations · Soft pink roses"
@@ -76,10 +121,16 @@
     "price": 275000,
     "category": "Bouquets",
     "image": "photo-1508610048659-a06b669e3321",
-    "alt": "Soft pink flower bouquet"
+    "alt": {
+      "id": "Soft pink flower bouquet",
+      "en": "Soft pink flower bouquet"
+    }
   },
   {
-    "name": "Velvet Rose",
+    "name": {
+      "id": "Velvet Rose",
+      "en": "Velvet Rose"
+    },
     "detail": {
       "id": "Mawar merah · Bungkus klasik",
       "en": "Red roses · Classic wrap"
@@ -87,10 +138,16 @@
     "price": 385000,
     "category": "Roses",
     "image": "photo-1518895949257-7621c3c786d7",
-    "alt": "Classic red roses"
+    "alt": {
+      "id": "Classic red roses",
+      "en": "Classic red roses"
+    }
   },
   {
-    "name": "Pure Serenity",
+    "name": {
+      "id": "Pure Serenity",
+      "en": "Pure Serenity"
+    },
     "detail": {
       "id": "Lili putih · Baby’s breath",
       "en": "White lilies · Baby’s breath"
@@ -98,18 +155,30 @@
     "price": 325000,
     "category": "Lilies",
     "image": "photo-1523438885200-e635ba2c371e",
-    "alt": "Elegant white lilies"
+    "alt": {
+      "id": "Elegant white lilies",
+      "en": "Elegant white lilies"
+    }
   },
   {
-    "name": "Sunday Bloom",
+    "name": {
+      "id": "Sunday Bloom",
+      "en": "Sunday Bloom"
+    },
     "detail": {
       "id": "Campuran bunga musiman · Bungkus pastel",
       "en": "Seasonal mix · Pastel wrap"
     },
     "price": 260000,
     "category": "Bouquets",
-    "tag": "POPULAR",
+    "tag": {
+      "id": "POPULER",
+      "en": "POPULAR"
+    },
     "image": "photo-1494627681218-3a7f8c4a5f5c",
-    "alt": "Mixed seasonal flower bouquet"
+    "alt": {
+      "id": "Mixed seasonal flower bouquet",
+      "en": "Mixed seasonal flower bouquet"
+    }
   }
 ]
