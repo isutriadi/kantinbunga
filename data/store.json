@@ -1,6 +1,9 @@
 {
   "name": "Kantin Bunga",
-  "tagline": "Flowers & Little Joys",
+  "tagline": {
+    "id": "Bunga & Kebahagiaan Kecil",
+    "en": "Flowers & Little Joys"
+  },
   "whatsappNumber": "",
   "currency": "IDR",
   "locale": "en-US",
