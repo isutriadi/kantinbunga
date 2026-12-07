@@ -1,0 +1,70 @@
+{
+  "language": "en",
+  "pageSize": 4,
+  "currency": "IDR",
+  "locale": "en-US",
+  "theme": {
+    "berry": "#cb7087",
+    "pink": "#edbeca",
+    "blush": "#ffd6dc",
+    "cream": "#fff1e4"
+  },
+  "categories": [
+    {
+      "id": "all",
+      "label": "All flowers"
+    },
+    {
+      "id": "Bouquets",
+      "label": "Bouquets"
+    },
+    {
+      "id": "Roses",
+      "label": "Roses"
+    },
+    {
+      "id": "Sunflowers",
+      "label": "Sunflowers"
+    },
+    {
+      "id": "Lilies",
+      "label": "Lilies"
+    }
+  ],
+  "labels": {
+    "home": "Home",
+    "collection": "Collection",
+    "about": "About Us",
+    "contact": "Contact",
+    "discover": "Discover Flowers",
+    "heroEyebrow": "FLOWERS FOR EVERY FEELING",
+    "heroTitle": "Let every story<br><em>blossom.</em>",
+    "heroDescription": "From warm greetings to life’s most special moments, let flowers say the beautiful things words sometimes cannot.",
+    "explore": "Explore the collection",
+    "ourStory": "Our story",
+    "crafted": "Thoughtfully arranged",
+    "forDays": "For brighter, more meaningful days",
+    "aboutEyebrow": "HELLO, FLOWER LOVERS",
+    "aboutTitle": "Simple gestures,<br><em>beautiful feelings.</em>",
+    "aboutDescription": "We believe every flower has a language. At Kantin Bunga, we carefully select each bloom and turn it into a little gift that leaves a lasting impression.",
+    "collectionEyebrow": "A SELECTION FROM THE HEART",
+    "collectionTitle": "Find your <em>kind of bloom.</em>",
+    "viewCollection": "Explore all flowers",
+    "previous": "Previous page",
+    "next": "Next page",
+    "showing": "Showing",
+    "of": "of",
+    "products": "products",
+    "order": "Order on WhatsApp",
+    "quote": "“Flowers don’t rush,<br>yet they always <em>bloom in their own time.</em>”",
+    "quoteBy": "— A LITTLE NOTE FROM KANTIN BUNGA —",
+    "contactEyebrow": "LET’S MAKE SOMEONE SMILE",
+    "contactTitle": "Have a story<br><em>you’d love to send?</em>",
+    "contactDescription": "Tell us about your special moment. We’ll help you find the perfect arrangement to express it.",
+    "contactButton": "Order via WhatsApp",
+    "backToTop": "Back to top",
+    "footer": "Made with love & petals."
+  },
+  "orderMessageTemplate": "Hi, I would like to order {item}.",
+  "showProductCategory": true
+}
